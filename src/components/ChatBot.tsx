@@ -20,17 +20,17 @@ const faqs: FAQ[] = [
     answer:
       "I am an active, fast-growing developer who learns by building real projects, from a rental platform with accounts, rent tracking, and messaging to a subscription tracker API. I work hard to prove myself with every project I take on, I communicate clearly, and I collaborate through Git using branches and pull requests. I take feedback seriously, and I'm committed to delivering reliable work and improving with every task.",
   },
-  {
-    question: "What do you do and what are your skills?",
+    {
+    question: "How do you work in a team? ",
     answer:
-      "I'm a Computer Science student and full-stack web developer. I build web applications with React and JavaScript on the frontend, and Node.js, Express, and MongoDB on the backend.",
+      "On the Nahi Business Center rental platform, I worked with a teammate for a real business. We split the work: I built the backend and database, which handle user accounts, rent tracking, and messaging with the owner, while my teammate worked on the website's frontend. We collaborated through Git, using separate branches and pull requests, so that both of us could change the project without overwriting each other's work, and we kept in touch about how the frontend and backend fit together.",
   },
   {
-    question: "What projects have you built?",
+    question: "Can you work with an existing system? ",
     answer:
-      "I built the backend and database for the Nahi Business Center rental platform, which includes user accounts, rent tracking, and messaging with the owner. I'm also building my own frontend for it, and I created the backend API for a subscription tracker. You can find all of them in the Projects section.",
+      "Yes. I'm building my own frontend for the existing Nahi Business Center backend. To do that, I study the API's routes and data, connect to the endpoints for accounts, rent tracking, and messaging, and handle details like authentication and allowed origins. I add to the system without changing or breaking the endpoints that the original website already uses. It shows that I can read other people's code, plan around what already exists, and deliver working features on top of it.",
   },
-  
+
   {
     question: "Are you available for freelance work?",
     answer:

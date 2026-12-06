@@ -29,7 +29,7 @@ const projects: Project[] = [
     title: 'Nahi Business Center: Custom Frontend',
     description:
       'My own frontend for the Nahi Business Center backend. It connects to the existing API for accounts, rent tracking, and owner messaging, showing that I can build on an existing system without breaking it.',
-    technologies: ['React', 'JavaScript', 'REST API'], // adjust to what you use
+    technologies: ['React', 'JavaScript', 'REST API'], 
     image: '/projects/nahiabt.png',
     demoUrl: '', // add the link after you deploy it
     githubUrl: '', 
@@ -39,7 +39,7 @@ const projects: Project[] = [
     title: 'Subscription Tracker: Backend API',
     description:
       'The backend of a subscription tracker app, built to store and manage users\' subscriptions through an API. Source code is available on GitHub.',
-    technologies: ['Node.js', 'Express', 'MongoDB','upstash','arcjet'], // adjust to match the repo
+    technologies: ['Node.js', 'Express', 'MongoDB','upstash','arcjet'], 
     image: '',
     demoUrl: '',
     githubUrl: 'https://github.com/kalidcode1/subscription-tracker', 
@@ -102,7 +102,7 @@ export default function ProjectsSection() {
                 <h3 className="text-xl font-bold mb-3 bg-gradient-to-r from-primary to-violet-500 bg-clip-text text-transparent">
                   {project.title}
                 </h3>
-                <p className="text-gray-600 dark:text-gray-300 mb-5 line-clamp-4">
+                <p className="text-gray-600 dark:text-gray-300 mb-5 ">
                   {project.description}
                 </p>
 

@@ -41,7 +41,6 @@ export default function SkillsSection() {
       skills: [
         { name: "Node.js", level: 85 },
         { name: "Express", level: 80 },
-        { name: "GraphQL", level: 70 },
         { name: "RESTful APIs", level: 80 },
         { name: "Authentication", level: 85 },
       ]
