@@ -37,7 +37,7 @@ const faqs: FAQ[] = [
       "Yes, I'm open to freelance projects and to junior or internship opportunities. Send me a short description of what you need, and I'll reply as soon as I can.",
   },
   {
-    question: "How can I contact you?",
+    question: "How can I contact you??",
     answer:
       "The fastest way is Telegram, using the button at the bottom of this window. You can also use the contact form at the bottom of this page.",
   },
